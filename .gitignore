@@ -1,0 +1,17 @@
+# .NET / C#
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# Flutter / Dart
+.dart_tool/
+.packages
+build/
+.idea/
+*.iml
+
+# OS / Misc
+.DS_Store
+Thumbs.db
